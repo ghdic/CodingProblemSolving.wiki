@@ -225,6 +225,7 @@ int main() {
 ```
 
 피보나치 수는 다음과 같은 성질도 만족합니다.
+
 ![fibo5.png](https://github.com/ghdic/CodingProblemSolving/blob/master/Image/GetFibonacciNumber/fibo5.png)
 
 
