@@ -119,7 +119,7 @@ int main() {
 
 따라서, 식을 정리해 아래와 같이 나타낼 수 있습니다.
 
-![fibo3.png](https://github.com/ghdic/CodingProblemSolving/blob/master/Image/GetFibonacciNumber/fibo4.png)
+![fibo3.png](https://github.com/ghdic/CodingProblemSolving/blob/master/Image/GetFibonacciNumber/fibo3.png)
 
 어떤 수의 K제곱은 O(log<sub>K</sub>)만에 구할 수 있습니다. ([1629번 문제: 곱셈](https://www.acmicpc.net/problem/1629))
 
